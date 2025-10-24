@@ -8,5 +8,3 @@ Record expenses and incomes via Siri → ChatGPT → JSON → Node.js backend �
 3) `npm i && npm run dev`
 4) `curl http://localhost:8080/health` → ok
 5) POST /siri con header `x-secret`.
-
-Vedi la conversazione per README completo e prompt Siri.
